@@ -1,0 +1,29 @@
+{
+    "PlatformerGenerator": {
+        "checkpoints": [
+            {
+                "steps": 18599,
+                "file_path": "results\\fuckMeBackToSq1\\PlatformerGenerator\\PlatformerGenerator-18599.onnx",
+                "reward": 5.974210566595981,
+                "creation_time": 1797523644.8285902,
+                "auxillary_file_paths": [
+                    "results\\fuckMeBackToSq1\\PlatformerGenerator\\PlatformerGenerator-18599.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 18599,
+            "file_path": "results\\fuckMeBackToSq1\\PlatformerGenerator.onnx",
+            "reward": 5.974210566595981,
+            "creation_time": 1797523644.8285902,
+            "auxillary_file_paths": [
+                "results\\fuckMeBackToSq1\\PlatformerGenerator\\PlatformerGenerator-18599.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

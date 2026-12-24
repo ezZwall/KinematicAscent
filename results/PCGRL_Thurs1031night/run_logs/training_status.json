@@ -1,0 +1,83 @@
+{
+    "PlatformerGenerator": {
+        "checkpoints": [
+            {
+                "steps": 19900,
+                "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-19900.onnx",
+                "reward": 5.063539723555247,
+                "creation_time": 1797564894.3812163,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-19900.pt"
+                ]
+            },
+            {
+                "steps": 39900,
+                "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-39900.onnx",
+                "reward": 5.631998538970947,
+                "creation_time": 1797565046.4365706,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-39900.pt"
+                ]
+            },
+            {
+                "steps": 59900,
+                "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-59900.onnx",
+                "reward": 6.1932132584708075,
+                "creation_time": 1797565194.066189,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-59900.pt"
+                ]
+            },
+            {
+                "steps": 79900,
+                "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-79900.onnx",
+                "reward": 6.506024898626865,
+                "creation_time": 1797565347.2129486,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-79900.pt"
+                ]
+            },
+            {
+                "steps": 99900,
+                "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-99900.onnx",
+                "reward": 6.748332738876343,
+                "creation_time": 1797565505.3118296,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-99900.pt"
+                ]
+            },
+            {
+                "steps": 119900,
+                "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-119900.onnx",
+                "reward": 6.845453999259255,
+                "creation_time": 1797565760.4850998,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-119900.pt"
+                ]
+            },
+            {
+                "steps": 131100,
+                "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-131100.onnx",
+                "reward": 6.886799500783284,
+                "creation_time": 1797565866.0924764,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-131100.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 131100,
+            "file_path": "results\\PCGRL_Thurs1031night\\PlatformerGenerator.onnx",
+            "reward": 6.886799500783284,
+            "creation_time": 1797565866.0924764,
+            "auxillary_file_paths": [
+                "results\\PCGRL_Thurs1031night\\PlatformerGenerator\\PlatformerGenerator-131100.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

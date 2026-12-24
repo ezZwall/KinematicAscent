@@ -1,0 +1,47 @@
+# =========================================================================
+# Unity Build & Cache Folders (Do NOT commit these to Git)
+# =========================================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# =========================================================================
+# Visual Studio / VS Code / JetBrains Rider Project Files
+# =========================================================================
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# =========================================================================
+# OS Generated Files
+# =========================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =========================================================================
+# Optional: Ignore generated log outputs if you don't want them in GitHub
+# Remove the # below if you DO want to track your generated level .txt files
+# =========================================================================
+# /Assets/Logs/

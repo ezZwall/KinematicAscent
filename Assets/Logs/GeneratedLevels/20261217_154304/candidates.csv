@@ -1,0 +1,7 @@
+Candidate,Timestamp,Verdict,Stage,Solvable,Clutter,Clearance,LateralChanges,NearestDiversity,PathNodes,Steps,EpisodeReward,AcceptedSoFar
+1,2026-12-17 15:43:51,RejectedStaircase,3,1,0.0000,0.6552,0,1.0000,34,331,16.2240,0
+2,2026-12-17 15:44:01,RejectedUnsolvable,3,0,0.0000,0.0000,0,1.0000,6,500,4.3478,0
+3,2026-12-17 15:44:11,RejectedUnsolvable,3,0,0.0000,0.0000,0,1.0000,13,500,4.8493,0
+4,2026-12-17 15:44:21,Accepted,3,1,0.0083,0.6774,1,1.0000,29,480,17.3889,1
+5,2026-12-17 15:44:31,RejectedUnsolvable,3,0,0.0000,0.0000,0,1.0000,9,500,5.4641,1
+6,2026-12-17 15:44:41,RejectedUnsolvable,3,0,0.0000,0.0000,0,1.0000,13,500,3.9286,1

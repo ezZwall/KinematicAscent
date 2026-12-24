@@ -1,0 +1,38 @@
+{
+    "PlatformerGenerator": {
+        "checkpoints": [
+            {
+                "steps": 499986,
+                "file_path": "results\\PCGRL_Wednesday718\\PlatformerGenerator\\PlatformerGenerator-499986.onnx",
+                "reward": 10.123167634010315,
+                "creation_time": 1797474763.7132857,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Wednesday718\\PlatformerGenerator\\PlatformerGenerator-499986.pt"
+                ]
+            },
+            {
+                "steps": 968928,
+                "file_path": "results\\PCGRL_Wednesday718\\PlatformerGenerator\\PlatformerGenerator-968928.onnx",
+                "reward": 10.266234174370766,
+                "creation_time": 1797484426.812215,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_Wednesday718\\PlatformerGenerator\\PlatformerGenerator-968928.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 968928,
+            "file_path": "results\\PCGRL_Wednesday718\\PlatformerGenerator.onnx",
+            "reward": 10.266234174370766,
+            "creation_time": 1797484426.812215,
+            "auxillary_file_paths": [
+                "results\\PCGRL_Wednesday718\\PlatformerGenerator\\PlatformerGenerator-968928.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "PlatformerGenerator": {
+        "checkpoints": [
+            {
+                "steps": 353730,
+                "file_path": "results\\PCGRL_moreSteps\\PlatformerGenerator\\PlatformerGenerator-353730.onnx",
+                "reward": 5.562728712956111,
+                "creation_time": 1797537801.961015,
+                "auxillary_file_paths": [
+                    "results\\PCGRL_moreSteps\\PlatformerGenerator\\PlatformerGenerator-353730.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 353730,
+            "file_path": "results\\PCGRL_moreSteps\\PlatformerGenerator.onnx",
+            "reward": 5.562728712956111,
+            "creation_time": 1797537801.961015,
+            "auxillary_file_paths": [
+                "results\\PCGRL_moreSteps\\PlatformerGenerator\\PlatformerGenerator-353730.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

@@ -1,0 +1,2 @@
+Candidate,Timestamp,Verdict,Stage,Solvable,Clutter,Clearance,LateralChanges,NearestDiversity,PathNodes,Steps,EpisodeReward,AcceptedSoFar
+1,2026-12-17 15:42:16,RejectedClutter,1,1,0.0500,0.5385,0,1.0000,29,91,15.4460,0

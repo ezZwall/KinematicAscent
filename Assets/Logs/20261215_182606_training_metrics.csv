@@ -1,0 +1,3 @@
+Episode,Timestamp,Stage,IsSolvable,RollingSuccessRate,ExplorationFrontierY,EpisodeReward,StepCount,EpisodeMaxY,PathLength,PlatformCount,SpikeCount
+1,2026-12-15 18:26:12,1,1,1.0000,19.0000,17.5068,576,19,33,22,0
+2,2026-12-15 18:26:14,1,0,0.5000,19.0000,8.6015,1000,11,16,22,0
